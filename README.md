@@ -1,5 +1,5 @@
 # 12-1-PRpractice
-
+Initial CI check.
 A simple Node.js calculator project for GitHub Actions.
 
 ## Requirements
